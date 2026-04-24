@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salon Élégance</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  background: black;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+/* NAV */
+nav {
+  background: #111;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 45px;
+}
+
+.btn {
+  margin-top: 20px;
+  background: gold;
+  color: black;
+  padding: 12px 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+}
+
+/* SECTIONS */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 30px;
+}
+
+/* SERVICES */
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* AVIS */
+.avis {
+  background: #111;
+  color: white;
+}
+
+.avis p {
+  max-width: 600px;
+  margin: auto;
+  font-style: italic;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Salon Élégance</h1>
+  <p>Votre style, notre signature</p>
+</header>
+
+<nav>
+  <a href="#">Accueil</a>
+  <a href="#">Services</a>
+  <a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+  <h2>Transformez votre style</h2>
+  <p>Coupe moderne • Barbe • Coloration</p>
+  <a href="tel:0600000000" class="btn">Réserver maintenant</a>
+</div>
+
+<div class="section">
+  <h2>Nos Services</h2>
+  <div class="services">
+    <div class="card">💇 Coupe homme - 15€</div>
+    <div class="card">💇‍♀️ Coupe femme - 25€</div>
+    <div class="card">🧔 Barbe - 10€</div>
+    <div class="card">🎨 Coloration - 40€</div>
+  </div>
+</div>
+
+<div class="section avis">
+  <h2>Avis clients</h2>
+  <p>"Service incroyable, très professionnel ! Je recommande à 100%"</p>
+</div>
+
+<div class="section">
+  <h2>Horaires</h2>
+  <p>Lundi - Samedi : 9h - 19h</p>
+</div>
+
+<div class="section">
+  <h2>Contact</h2>
+  <p>📍 Nantes</p>
+  <p>📞 06 00 00 00 00</p>
+</div>
+
+<footer>
+  <p>© 2026 Salon Élégance</p>
+</footer>
+
+</body>
+</html>
